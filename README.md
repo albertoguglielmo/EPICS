@@ -5,7 +5,7 @@
 # 🧪 **Monochromator Project — EPICS Laboratory 2025**
 
 This repository contains the work developed for the **Monochromator** project at the *EPICS Laboratory (2025)*.  
-The project focuses on the design, implementation, and control of a precision monochromator system for optical experiments.
+The project focuses on control of a monochromator system for optical experiments.
 
 ---
 
